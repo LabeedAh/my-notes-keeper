@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My Notes Keeper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Notes Keeper</h1>
+      <div class="header-actions">
+        <button id="exportBtn" class="text-btn" title="Export notes">Export</button>
+        <label class="importLabel text-btn" title="Import notes">
+          Import
+          <input id="importFile" type="file" accept=".txt" />
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <textarea id="noteInput" placeholder="Write a quick note..."></textarea>
+      <div class="controls">
+        <button id="addBtn" class="primary">Add</button>
+        <button id="clearAll" class="ghost" title="Clear all notes">Clear All</button>
+      </div>
+
+      <h2 class="sr">Saved Notes</h2>
+      <ul id="notesList" class="notes"></ul>
+    </main>
+
+    <footer>
+      <small>Made by Invodev</small>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
